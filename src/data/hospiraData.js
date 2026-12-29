@@ -945,6 +945,46 @@ export const GALLERY_PHOTOS = [
 
 export const BLOGS = [
   {
+    id: 'ss-flanges-asme-b16-5-guide-vizag',
+    title: 'ASME B16.5 Stainless Steel Flanges (150# to 2500#) Buying Guide in Visakhapatnam',
+    date: '29 Dec 2026 · Stainless Steel Flanges',
+    image: '/images/ss-flange.jpg',
+    excerpt:
+      'Compare Weld Neck, Slip-On, Blind, Socket Weld & RTJ SS 304/316L flanges stocked in Old Gajuwaka, Visakhapatnam with EN 10204 3.1 MTC.',
+    content:
+      'Selecting the right flange pressure class (Class 150#, 300#, 600# up to 2500#) and facing (RF, FF, RTJ) is critical for refinery, marine, and chemical pipelines across Visakhapatnam, Parwada, and Atchutapuram. At Hospira Steel & Alloy (Old Gajuwaka), we stock ASTM A182 F304, F304L, F316, F316L, and Duplex flanges from 1/2" NB to 60" NB with 100% ultrasonic and PMI verification. Indicative rates start from ₹180 per piece depending on size and schedule.',
+  },
+  {
+    id: 'ss-flange-gasket-selection-vizag',
+    title: 'How to Pair SS Flanges with Spiral Wound & PTFE Gaskets for Leak-Free Piping in Vizag',
+    date: '29 Dec 2026 · Flanges & Gaskets',
+    image: '/images/ss-gasket.jpg',
+    excerpt:
+      'Prevent flange leaks in high-temperature steam and coastal chemical lines by matching ASME B16.5 flange facings with Spiral Wound, PTFE, or RTJ gaskets.',
+    content:
+      'Even a precision-machined SS 316L weld-neck flange requires the right gasket compression to seal under thermal cycling. Raised Face (RF) flanges pair best with SS 316 Spiral Wound Graphite or PTFE gaskets for corrosive chemical service in Parwada and Vizag Port, while Ring Type Joint (RTJ) flanges use solid metal ring gaskets for high-pressure 900#–2500# lines. Hospira Steel & Alloy supplies matched flanges, stud bolts (ASTM A193 B8/B8M), and gaskets under one roof.',
+  },
+  {
+    id: 'dairy-fittings-tc-clamps-pharma-vizag',
+    title: 'SS 316L Dairy Fittings, Tri-Clamp Ferrules & SMS Unions for Pharma & Dairy Plants in Vizag',
+    date: '29 Dec 2026 · Dairy Fittings',
+    image: '/images/ss-dairy-fittings.jpg',
+    excerpt:
+      'Hygienic 3-A Sanitary and DIN 11850 SS 304/316L Tri-Clamp ferrules, sight glasses, and butterfly valves for dairy, food & pharma cleanrooms.',
+    content:
+      'Dairy, beverage, and pharmaceutical formulation facilities in Jawaharlal Nehru Pharma City (Parwada), Atchutapuram, and coastal Andhra Pradesh rely on crevice-free sanitary connections. Hospira Steel & Alloy stocks mirror-polished SS 304 and SS 316L Tri-Clamp (TC) ferrules, SMS/IDF/DIN unions, sight glasses, spray balls, and sanitary butterfly valves from 1/2" to 6" OD (indicative ₹140–₹3,200/pc) with full material traceability.',
+  },
+  {
+    id: 'ss-wiremesh-grades-mesh-count-vizag',
+    title: 'SS 304 vs SS 316 Wiremesh: Choosing the Right Mesh Count & Weave in Visakhapatnam',
+    date: '29 Dec 2026 · SS Wiremesh',
+    image: '/images/ss-wiremesh.jpg',
+    excerpt:
+      'Complete guide to 2–400 mesh stainless steel woven wiremesh (plain, twill & Dutch weave) for chemical filtration, sieving, and safety screens.',
+    content:
+      'From coarse 2-mesh safety guards to ultra-fine 400-mesh chemical and pharma sieves, choosing between SS 304 and molybdenum-alloyed SS 316 wiremesh determines service life in Visakhapatnam’s coastal humidity. Hospira Steel & Alloy supplies woven SS wiremesh in 1000 mm, 1220 mm, and 1500 mm widths (indicative ₹35–₹220/sq.ft) alongside resistance-welded SS weldmesh panels across Gajuwaka and Andhra Pradesh.',
+  },
+  {
     id: 'ready-stock-jindal-pipes-vizag',
     title: 'Ready Stock: Jindal Stainless Steel Pipes & Tubes in Visakhapatnam',
     date: '5 Dec 2026 · Pipe Dealers in Visakhapatnam',
