@@ -945,6 +945,100 @@ export const GALLERY_PHOTOS = [
 
 export const BLOGS = [
   {
+    id: 'stainless-steel-pipe-schedule-chart-weight-guide-vizag',
+    title: 'Stainless Steel Pipe Schedule Chart & Weight Calculation Guide (ASME B36.19 / B36.10)',
+    seoTitle: 'Stainless Steel Pipe Schedule Chart & Weight Guide | Hospira Steel Vizag',
+    metaDescription:
+      'Complete ASME B36.19 & B36.10 stainless steel pipe schedule chart (Sch 5S–XXS), OD, wall thickness & kg/m weight formula for Vizag industrial buyers.',
+    keywords:
+      'Stainless Steel Pipe Supplier in Visakhapatnam, stainless steel pipe schedule chart, stainless steel pipe weight calculation, ASTM A312 stainless steel pipe, SS 304 vs SS 316, steel suppliers in Gajuwaka, pipe suppliers in Atchutapuram',
+    date: '29 Dec 2026 · Pipe Schedules & Standards',
+    image: '/images/cat-pipes.jpg',
+    imageAlt:
+      'Stainless steel seamless and ERW pipes stocked at Hospira Steel & Alloy in Old Gajuwaka, Visakhapatnam',
+    excerpt:
+      'Engineering reference for ASME B36.19M (5S, 10S, 40S, 80S) and B36.10M pipe schedules, wall thicknesses, ASTM A312 TP304/316L weight calculations, and procurement in Visakhapatnam.',
+    intro:
+      'Selecting the correct pipe schedule is one of the most consequential decisions in industrial piping design. Under-specifying wall thickness risks premature failure under operating pressure and corrosion allowance, while over-specifying inflates material and welding costs. For procurement managers, piping engineers, and contractors across Old Gajuwaka, Parwada, Atchutapuram, and Kakinada, this engineering guide breaks down ASME B36.19M and B36.10M stainless steel pipe schedules, the exact kg/m weight calculation formula, and how to verify genuine ASTM A312 material.',
+    sections: [
+      {
+        heading: 'What Does Pipe Schedule (SCH) Mean in Stainless Steel Piping?',
+        paragraphs: [
+          'In ASME piping standards, Nominal Pipe Size (NPS, or Nominal Bore NB in inches) defines the approximate internal flow size, while the Schedule number indicates the wall thickness for a fixed Outside Diameter (OD). Keeping the OD constant for a given NPS ensures that pipes of different wall thicknesses remain compatible with standard ASME B16.5 flanges, ASME B16.9 buttweld fittings, and pipe clamps.',
+          'Stainless steel pipes follow ASME B36.19M (which uses the "S" suffix: Sch 5S, 10S, 40S, and 80S) and ASME B36.10M (which covers thicker walls such as Sch 40, Sch 80, Sch 160, and XXS). While Sch 40 and 40S share identical wall thicknesses from 1/8" through 10" NPS, they diverge at 12" NPS and larger — an important detail when ordering large-diameter headers from a Stainless Steel Pipe Supplier in Visakhapatnam.',
+        ],
+      },
+      {
+        heading: 'Stainless Steel Pipe Schedule Chart (1/2" NB to 8" NB)',
+        paragraphs: [
+          'The table below lists standard Outside Diameters (mm) and Wall Thicknesses (mm) per ASME B36.19M / B36.10M for the most widely ordered industrial pipe sizes in Visakhapatnam and Andhra Pradesh:',
+        ],
+        table: {
+          headers: ['NPS (NB)', 'OD (mm)', 'Sch 10S (mm)', 'Sch 40S (mm)', 'Sch 80S (mm)', 'Sch 160 (mm)'],
+          rows: [
+            ['1/2" (DN 15)', '21.3', '2.11', '2.77', '3.73', '4.78'],
+            ['3/4" (DN 20)', '26.7', '2.11', '2.87', '3.91', '5.56'],
+            ['1" (DN 25)', '33.4', '2.77', '3.38', '4.55', '6.35'],
+            ['1-1/2" (DN 40)', '48.3', '2.77', '3.68', '5.08', '7.14'],
+            ['2" (DN 50)', '60.3', '2.77', '3.91', '5.54', '8.74'],
+            ['3" (DN 80)', '88.9', '3.05', '5.49', '7.62', '11.13'],
+            ['4" (DN 100)', '114.3', '3.05', '6.02', '8.56', '13.49'],
+            ['6" (DN 150)', '168.3', '3.40', '7.11', '10.97', '18.26'],
+            ['8" (DN 200)', '219.1', '3.76', '8.18', '12.70', '23.01'],
+          ],
+        },
+      },
+      {
+        heading: 'How to Calculate Stainless Steel Pipe Weight (kg/m)',
+        paragraphs: [
+          'Procurement teams frequently convert meterage into kilograms to verify mill test weights, freight capacity, and project budgets. The theoretical weight of a round stainless steel pipe per meter is calculated using:',
+          'Weight (kg/m) = (OD − Wall Thickness) × Wall Thickness × π × Density ÷ 1000',
+          'For austenitic grades such as SS 304 and SS 304L, standard density is 7.93 g/cm³ (giving the common engineering factor 0.02491). For molybdenum-bearing SS 316 and SS 316L, density is 7.98 g/cm³ (factor 0.02507). You can also run instant calculations for any NPS size using the interactive Pipe Weight Calculator on the Hospira Steel & Alloy homepage.',
+        ],
+      },
+      {
+        heading: 'ASTM A312 Pipes vs ASTM A403 Fittings — Avoiding Common Spec Mistakes',
+        paragraphs: [
+          'A frequent procurement error is mixing up pipe and fitting standards on Bills of Materials (BOMs). ASTM A312 covers seamless and straight-seam welded austenitic stainless steel pipes (e.g., TP304, TP304L, TP316, TP316L) intended for high-temperature and general corrosive service. By contrast, wrought austenitic stainless steel buttweld fittings (elbows, tees, reducers, caps) are specified under ASTM A403 (grades WP304, WP316L) and manufactured to ASME B16.9 dimensions.',
+          'Similarly, remember that low-carbon "L" grades (SS 304L and SS 316L, max 0.03% carbon) are preferred over standard 304/316 whenever heavy welding is involved, as they prevent intergranular carbide precipitation in the heat-affected zone — especially vital in coastal Visakhapatnam chemical and pharmaceutical plants.',
+        ],
+        bullets: [
+          'Sch 5S & 10S: Low-pressure utility lines, chilled water, food & beverage, and structural fabrication.',
+          'Sch 40S: Standard process piping across pharma (Parwada), chemical (Atchutapuram), and general industrial lines.',
+          'Sch 80S & 160: High-pressure steam, refinery headers, boiler feed lines, and severe corrosion-allowance service.',
+        ],
+      },
+      {
+        heading: 'Sourcing Certified ASTM A312 Pipes in Visakhapatnam & Andhra Pradesh',
+        paragraphs: [
+          'Whether your project requires seamless ASTM A312 TP316L pipes for a coastal marine manifold or Jindal Stainless ERW Sch 40S pipes for a commercial utility line, always verify heat-number stenciling against EN 10204 3.1 Mill Test Certificates (MTC) and Positive Material Identification (PMI) reports.',
+          'Established in September 2006 in Old Gajuwaka, Visakhapatnam (0.1 km from NH-16 and 12.5 km from Visakhapatnam Seaport), Hospira Steel & Alloy stocks SS 304, 304L, 316, 316L, 309, 310, and 321 pipes alongside matching ASME B16.5 flanges, B16.9 buttweld fittings, B16.11 forged fittings, industrial valves, and fasteners.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between Sch 40 and Sch 40S in stainless steel pipes?',
+        a: 'From 1/8" NB to 10" NB, Sch 40 (ASME B36.10M) and Sch 40S (ASME B36.19M) have identical wall thicknesses. At 12" NB and larger, Sch 40S remains 9.53 mm thick while Sch 40 increases with pipe diameter.',
+      },
+      {
+        q: 'Which schedule is most commonly stocked in Visakhapatnam for SS 304 and SS 316L?',
+        a: 'Sch 10S, Sch 40S, and Sch 80S in 1/2" NB to 12" NB are the most commonly stocked schedules at Hospira Steel & Alloy in Old Gajuwaka, Visakhapatnam, with heavier schedules available on order.',
+      },
+      {
+        q: 'Does Hospira Steel & Alloy provide Mill Test Certificates (MTC) for ASTM A312 pipes?',
+        a: 'Yes. Every dispatch can be supplied with EN 10204 3.1 Mill Test Certificates and Positive Material Identification (PMI) verification matching the heat numbers stenciled on the pipes.',
+      },
+    ],
+    internalLinks: [
+      { label: 'Stainless Steel Pipes', to: '/stainless-steel-pipe' },
+      { label: 'SS Pipe Supplier Vizag', to: '/ss-pipe-supplier-in-vizag' },
+      { label: 'Flanges & Fittings', to: '/fittings-flange-fasteners' },
+      { label: 'Pipe Weight Calculator', to: '/' },
+      { label: 'Contact Old Gajuwaka Desk', to: '/contact' },
+    ],
+  },
+  {
     id: 'ss-flanges-asme-b16-5-guide-vizag',
     title: 'ASME B16.5 Stainless Steel Flanges (150# to 2500#) Buying Guide in Visakhapatnam',
     date: '29 Dec 2026 · Stainless Steel Flanges',

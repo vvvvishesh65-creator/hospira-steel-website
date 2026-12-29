@@ -304,7 +304,7 @@ export default function HomePage({ onOpenQuote }) {
                   <div className="blog-meta">{post.date}</div>
                   <h3 className="blog-title">{post.title}</h3>
                   <p className="blog-excerpt">{post.excerpt}</p>
-                  <Link to={`/blogs#${post.id}`} className="blog-read-more">
+                  <Link to={`/blogs/${post.id}`} className="blog-read-more">
                     READ MORE <ArrowRight size={15} />
                   </Link>
                 </div>

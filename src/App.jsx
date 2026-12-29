@@ -16,6 +16,7 @@ import BlogsPage from './pages/BlogsPage';
 import FaqsPage from './pages/FaqsPage';
 import TestimonialsPage from './pages/TestimonialsPage';
 import LandingGuidePage, { LANDING_CONFIGS } from './pages/LandingGuidePage';
+import { BLOGS } from './data/hospiraData';
 
 const ROUTE_SEO = {
   '/': {
@@ -84,9 +85,18 @@ function ScrollToTop() {
 
     const slug = pathname.replace(/^\//, '');
     const landing = LANDING_CONFIGS[slug];
-    const meta = landing
-      ? { title: landing.seoTitle, desc: landing.seoDesc, keywords: landing.seoKeywords }
-      : ROUTE_SEO[pathname] || ROUTE_SEO['/'];
+    const blogMatch = pathname.startsWith('/blogs/')
+      ? BLOGS.find((b) => b.id === pathname.replace('/blogs/', ''))
+      : null;
+    const meta = blogMatch
+      ? {
+          title: blogMatch.seoTitle || `${blogMatch.title} | Hospira Steel & Alloy`,
+          desc: blogMatch.metaDescription || blogMatch.excerpt,
+          keywords: blogMatch.keywords || '',
+        }
+      : landing
+        ? { title: landing.seoTitle, desc: landing.seoDesc, keywords: landing.seoKeywords }
+        : ROUTE_SEO[pathname] || ROUTE_SEO['/'];
     document.title = meta.title;
     const descTag = document.querySelector('meta[name="description"]');
     if (descTag) descTag.setAttribute('content', meta.desc);
@@ -129,6 +139,7 @@ export default function App() {
           />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/blogs" element={<BlogsPage onOpenQuote={handleOpenQuote} />} />
+          <Route path="/blogs/:id" element={<BlogsPage onOpenQuote={handleOpenQuote} />} />
           <Route path="/faqs" element={<FaqsPage onOpenQuote={handleOpenQuote} />} />
           <Route
             path="/testimonials"
